@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    background-color: black;
+    height: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding-right: 10px;
+}
+.navbar h2{
+    padding-left: 10px;
+}
+
+i{
+    padding: 10px;
+}
+@media (max-width: 500px){
+    .navbar{
+        flex-direction: row;
+        width: 100%;
+    }
+    ul{
+        flex-direction: row;
+        text-align: center;
+        display: flex;
+    }
+ span{
+    display: none;
+ }
+}
